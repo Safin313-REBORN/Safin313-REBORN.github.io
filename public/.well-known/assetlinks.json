@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.safin313_reborn.twa",
+    "sha256_cert_fingerprints": ["20:F1:5A:A0:B7:9E:0B:86:DC:EE:A7:84:1E:4A:16:BF:1A:23:BE:54:41:73:CC:FF:82:4A:E7:36:60:FB:85:F4"]
+  }
+}]
