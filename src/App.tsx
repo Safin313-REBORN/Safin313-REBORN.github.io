@@ -33,6 +33,7 @@ import { CompetitiveProgrammingSection } from './components/sections/Competitive
 import { RoadmapSection } from './components/sections/RoadmapSection';
 import { CertificatesSection } from './components/sections/CertificatesSection';
 import { ExperienceSection } from './components/sections/ExperienceSection';
+import { BlogSection } from './components/sections/BlogSection';
 import { ContactSection } from './components/sections/ContactSection';
 
 export const App: React.FC = () => {
@@ -112,6 +113,11 @@ export const App: React.FC = () => {
         {/* Leadership & Institutional Experience */}
         <AnimatedSection id="leadership">
           <ExperienceSection onSelectDetail={handleSelectDetail} />
+        </AnimatedSection>
+
+        {/* Blog & LinkedIn Dispatches */}
+        <AnimatedSection id="blog" showEdgeBlur={false}>
+          <BlogSection />
         </AnimatedSection>
 
         {/* Inquire & Direct Connect */}

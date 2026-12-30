@@ -144,7 +144,7 @@ export const ContactSection: React.FC = () => {
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b dark:border-white/10 border-black/10 pb-8 mb-16">
         <div>
           <div className="flex items-center gap-3 font-mono text-xs uppercase tracking-[0.25em] dark:text-cream/50 text-neutral-500 mb-2">
-            <span className="text-gold">11</span>
+            <span className="text-gold">12</span>
             <span>/</span>
             <span>Initiate Contact</span>
           </div>

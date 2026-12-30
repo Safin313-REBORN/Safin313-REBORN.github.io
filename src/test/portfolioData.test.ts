@@ -4,6 +4,7 @@ import path from 'node:path';
 import { CANDIDATE_INFO, CERTIFICATES } from '../data/portfolioData';
 import { CARD_DETAILS } from '../data/cardDetails';
 import { CERTIFICATE_WHEEL_ITEMS } from '../data/certificateWheelData';
+import { BLOG_POSTS } from '../data/blogData';
 
 describe('Portfolio Core Data Integrity', () => {
   it('validates WhatsApp Click-to-Chat API format uses numerical international format', () => {
@@ -66,6 +67,26 @@ describe('Portfolio Core Data Integrity', () => {
       expect(ids.has(cert.id)).toBe(false);
       ids.add(cert.id);
       expect(CARD_DETAILS[cert.detailId], `Missing CARD_DETAILS entry: ${cert.detailId}`).toBeDefined();
+    }
+  });
+
+  it('validates all BLOG_POSTS entries have unique IDs, LinkedIn URLs, and existing local images', () => {
+    expect(BLOG_POSTS.length).toBe(4);
+    const ids = new Set<string>();
+
+    for (const post of BLOG_POSTS) {
+      expect(ids.has(post.id)).toBe(false);
+      ids.add(post.id);
+      expect(post.title).toBeTruthy();
+      expect(post.caption).toBeTruthy();
+      expect(post.date).toBeTruthy();
+      expect(post.linkedinUrl).toMatch(/^https:\/\/www\.linkedin\.com\//);
+      expect(post.images.length).toBeGreaterThanOrEqual(1);
+
+      for (const img of post.images) {
+        const assetPath = path.resolve(process.cwd(), 'public', img.src.replace(/^\//, ''));
+        expect(fs.existsSync(assetPath), `Missing blog image asset: ${assetPath}`).toBe(true);
+      }
     }
   });
 });

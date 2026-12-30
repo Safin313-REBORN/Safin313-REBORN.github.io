@@ -11,7 +11,8 @@ export const NAV_LINKS: NavLinkItem[] = [
   { label: 'Roadmap', href: '#roadmap', sectionId: 'roadmap', number: '08' },
   { label: 'Certificates', href: '#certificates', sectionId: 'certificates', number: '09' },
   { label: 'Leadership', href: '#leadership', sectionId: 'leadership', number: '10' },
-  { label: 'Connect', href: '#connect', sectionId: 'connect', number: '11' },
+  { label: 'Blog', href: '#blog', sectionId: 'blog', number: '11' },
+  { label: 'Connect', href: '#connect', sectionId: 'connect', number: '12' },
 ];
 
 export const ALL_NAV_SECTIONS = [
@@ -27,6 +28,7 @@ export const ALL_NAV_SECTIONS = [
   'certificates',
   'credentials',
   'leadership',
+  'blog',
   'connect',
 ];
 

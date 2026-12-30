@@ -25,6 +25,7 @@ const NAV_ITEMS: NavItem[] = [
   { label: 'Publications', targetId: 'publications' },
   { label: 'Competitive CP', targetId: 'competitive-programming' },
   { label: 'Certificates', targetId: 'certificates' },
+  { label: 'Blog', targetId: 'blog' },
   { label: 'Connect', targetId: 'connect' },
 ];
 
