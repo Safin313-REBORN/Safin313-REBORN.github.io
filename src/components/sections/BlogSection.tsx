@@ -157,8 +157,8 @@ export const BlogSection: React.FC = () => {
           </div>
         </div>
 
-        {/* 2-Column Editorial Card Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+        {/* 3-Column Editorial Card Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {filteredPosts.map((post) => {
             const cover = post.images[0];
             return (
@@ -202,7 +202,7 @@ export const BlogSection: React.FC = () => {
                 </button>
 
                 {/* Card Body */}
-                <div className="flex flex-1 flex-col p-6 sm:p-7">
+                <div className="flex flex-1 flex-col p-5 sm:p-6">
                   {/* Meta Row */}
                   <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 font-mono text-[11px] dark:text-cream/55 text-neutral-500 mb-3">
                     <span className="inline-flex items-center gap-1.5 text-[#0a66c2] dark:text-[#38bdf8] font-medium">
@@ -221,7 +221,7 @@ export const BlogSection: React.FC = () => {
                     </span>
                   </div>
 
-                  <h3 className="font-forum text-2xl dark:text-white text-neutral-900 leading-snug group-hover:text-gold transition-colors">
+                  <h3 className="font-forum text-xl dark:text-white text-neutral-900 leading-snug group-hover:text-gold transition-colors">
                     {post.title}
                   </h3>
 
