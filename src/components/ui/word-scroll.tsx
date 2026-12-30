@@ -13,13 +13,13 @@ const letterVariants: Variants = {
     y: '0%',
   },
   hover: {
-    y: '-105%',
+    y: '-115%',
   },
 };
 
 const secondaryLetterVariants: Variants = {
   rest: {
-    y: '105%',
+    y: '115%',
   },
   hover: {
     y: '0%',
@@ -34,11 +34,11 @@ export const WordScroll: React.FC<WordScrollProps> = ({
 }) => {
   return (
     <span
-      className={`relative inline-flex items-center justify-center overflow-hidden h-[1.3em] leading-[1.3em] select-none ${className}`}
+      className={`relative inline-flex items-center justify-center overflow-hidden h-[1.6em] leading-[1.55em] select-none ${className}`}
     >
       <span className="sr-only">{label}</span>
       <span
-        className="inline-flex items-center justify-center leading-[1.3em]"
+        className="inline-flex items-center justify-center leading-[1.55em]"
         aria-hidden="true"
       >
         {label.split('').map((char, index) => {
@@ -46,11 +46,11 @@ export const WordScroll: React.FC<WordScrollProps> = ({
           return (
             <span
               key={index}
-              className="relative inline-block overflow-hidden h-[1.3em] leading-[1.3em]"
+              className="relative inline-block align-top overflow-hidden h-[1.6em] leading-[1.55em]"
             >
               {/* Primary Character: Visible at rest, rolls up on hover */}
               <motion.span
-                className={`inline-block leading-[1.3em] ${
+                className={`inline-block align-top leading-[1.55em] ${
                   isActive
                     ? 'dark:text-white text-neutral-900 font-medium'
                     : 'dark:text-cream/80 text-neutral-600'
@@ -67,7 +67,7 @@ export const WordScroll: React.FC<WordScrollProps> = ({
 
               {/* Secondary Character: Rolls up from bottom on hover in luxury gold */}
               <motion.span
-                className={`absolute inset-0 inline-block leading-[1.3em] ${
+                className={`absolute inset-0 inline-block align-top leading-[1.55em] ${
                   isActive
                     ? 'dark:text-gold text-[#997300] font-medium'
                     : 'dark:text-gold text-[#997300]'

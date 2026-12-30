@@ -145,7 +145,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenMobile, isMobileOpen }) =>
                       : 'dark:text-cream/70 text-neutral-600 dark:hover:text-white hover:text-black dark:hover:bg-white/[0.04] hover:bg-black/[0.03]'
                   }`}
                 >
-                  <span className="relative z-10 block leading-none">
+                  <span className="relative z-10 inline-flex items-center">
                     <WordScroll
                       label={item.label}
                       isActive={isActive}
