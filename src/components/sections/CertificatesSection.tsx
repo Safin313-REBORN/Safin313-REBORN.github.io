@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useMemo } from 'react';
+import { createPortal } from 'react-dom';
 import {
   CERTIFICATE_WHEEL_ITEMS,
   CertificateItem,
@@ -68,8 +69,16 @@ export const CertificatesSection: React.FC<CertificatesSectionProps> = ({ onSele
   useEffect(() => {
     if (!activeModalCert) return;
 
-    const originalOverflow = document.body.style.overflow;
+    const scrollbarWidth = window.innerWidth - document.documentElement.clientWidth;
+    const originalBodyOverflow = document.body.style.overflow;
+    const originalHtmlOverflow = document.documentElement.style.overflow;
+    const originalPaddingRight = document.body.style.paddingRight;
+
+    document.documentElement.style.overflow = 'hidden';
     document.body.style.overflow = 'hidden';
+    if (scrollbarWidth > 0) {
+      document.body.style.paddingRight = `${scrollbarWidth}px`;
+    }
 
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
@@ -79,7 +88,9 @@ export const CertificatesSection: React.FC<CertificatesSectionProps> = ({ onSele
 
     window.addEventListener('keydown', handleKeyDown);
     return () => {
-      document.body.style.overflow = originalOverflow;
+      document.documentElement.style.overflow = originalHtmlOverflow;
+      document.body.style.overflow = originalBodyOverflow;
+      document.body.style.paddingRight = originalPaddingRight;
       window.removeEventListener('keydown', handleKeyDown);
     };
   }, [activeModalCert]);
@@ -377,22 +388,24 @@ export const CertificatesSection: React.FC<CertificatesSectionProps> = ({ onSele
       {/* =========================================================================
           CERTIFICATE DETAIL MODAL: High-Res Inspection View
           ========================================================================= */}
-      {activeModalCert && (
-        <div
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="cert-modal-title"
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 md:p-8"
-        >
-          {/* Backdrop */}
+      {typeof document !== 'undefined' &&
+        activeModalCert &&
+        createPortal(
           <div
-            onClick={() => setActiveModalCert(null)}
-            aria-hidden="true"
-            className="fixed inset-0 bg-black/85 backdrop-blur-xl transition-opacity animate-in fade-in duration-200"
-          />
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="cert-modal-title"
+            className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 md:p-8"
+          >
+            {/* Backdrop */}
+            <div
+              onClick={() => setActiveModalCert(null)}
+              aria-hidden="true"
+              className="fixed inset-0 bg-black/75 dark:bg-black/85 backdrop-blur-xl transition-opacity animate-in fade-in duration-200"
+            />
 
-          {/* Modal Container */}
-          <div className="relative z-10 w-full max-w-4xl max-h-[92vh] overflow-y-auto rounded-3xl border dark:border-white/15 border-black/15 dark:bg-[#0f0f0f] bg-white p-6 sm:p-8 dark:text-cream text-neutral-900 shadow-2xl animate-in zoom-in-95 duration-200 focus:outline-none">
+            {/* Modal Container */}
+            <div className="relative z-10 w-full max-w-4xl max-h-[88vh] overflow-y-auto overscroll-contain rounded-3xl border dark:border-white/15 border-black/15 dark:bg-[#0f0f0f] bg-white p-6 sm:p-8 dark:text-cream text-neutral-900 shadow-2xl animate-in zoom-in-95 duration-200 focus:outline-none">
             {/* Top Bar with Badges and Close Button */}
             <div className="flex items-start justify-between gap-4 border-b dark:border-white/10 border-black/10 pb-5 mb-6">
               <div className="space-y-2">
@@ -514,8 +527,9 @@ export const CertificatesSection: React.FC<CertificatesSectionProps> = ({ onSele
               </div>
             </div>
           </div>
-        </div>
-      )}
+        </div>,
+          document.body
+        )}
     </section>
   );
 };

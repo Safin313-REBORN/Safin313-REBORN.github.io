@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useMemo, useCallback } from 'react';
+import { createPortal } from 'react-dom';
 import { BLOG_CATEGORIES, BLOG_POSTS, BlogPostItem } from '../../data/blogData';
 import { CANDIDATE_INFO } from '../../data/portfolioData';
 import { LinkedinIcon } from '../common/SocialIcons';
@@ -51,8 +52,16 @@ export const BlogSection: React.FC = () => {
   useEffect(() => {
     if (!activePost) return;
 
-    const originalOverflow = document.body.style.overflow;
+    const scrollbarWidth = window.innerWidth - document.documentElement.clientWidth;
+    const originalBodyOverflow = document.body.style.overflow;
+    const originalHtmlOverflow = document.documentElement.style.overflow;
+    const originalPaddingRight = document.body.style.paddingRight;
+
+    document.documentElement.style.overflow = 'hidden';
     document.body.style.overflow = 'hidden';
+    if (scrollbarWidth > 0) {
+      document.body.style.paddingRight = `${scrollbarWidth}px`;
+    }
 
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
@@ -66,7 +75,9 @@ export const BlogSection: React.FC = () => {
 
     window.addEventListener('keydown', handleKeyDown);
     return () => {
-      document.body.style.overflow = originalOverflow;
+      document.documentElement.style.overflow = originalHtmlOverflow;
+      document.body.style.overflow = originalBodyOverflow;
+      document.body.style.paddingRight = originalPaddingRight;
       window.removeEventListener('keydown', handleKeyDown);
     };
   }, [activePost, closePost, showPrevImage, showNextImage]);
@@ -266,20 +277,23 @@ export const BlogSection: React.FC = () => {
       </div>
 
       {/* Full Post Reader & Multi-Photo Gallery Modal */}
-      {activePost && activeImage && (
-        <div
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="blog-modal-title"
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 md:p-8"
-        >
+      {typeof document !== 'undefined' &&
+        activePost &&
+        activeImage &&
+        createPortal(
           <div
-            onClick={closePost}
-            aria-hidden="true"
-            className="fixed inset-0 bg-black/85 backdrop-blur-xl transition-opacity animate-in fade-in duration-200"
-          />
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="blog-modal-title"
+            className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 md:p-8"
+          >
+            <div
+              onClick={closePost}
+              aria-hidden="true"
+              className="fixed inset-0 bg-black/75 dark:bg-black/85 backdrop-blur-xl transition-opacity animate-in fade-in duration-200"
+            />
 
-          <div className="relative z-10 w-full max-w-4xl max-h-[92vh] overflow-y-auto rounded-3xl border dark:border-white/15 border-black/15 dark:bg-[#0f0f0f] bg-white p-6 sm:p-8 dark:text-cream text-neutral-900 shadow-2xl animate-in zoom-in-95 duration-200">
+            <div className="relative z-10 w-full max-w-4xl max-h-[88vh] overflow-y-auto overscroll-contain rounded-3xl border dark:border-white/15 border-black/15 dark:bg-[#0f0f0f] bg-white p-6 sm:p-8 dark:text-cream text-neutral-900 shadow-2xl animate-in zoom-in-95 duration-200">
             {/* Modal Header */}
             <div className="flex items-start justify-between gap-4 border-b dark:border-white/10 border-black/10 pb-5 mb-6">
               <div className="space-y-2">
@@ -431,8 +445,9 @@ export const BlogSection: React.FC = () => {
               </button>
             </div>
           </div>
-        </div>
-      )}
+        </div>,
+          document.body
+        )}
     </section>
   );
 };
