@@ -8,7 +8,6 @@ import {
   Calendar,
   ChevronLeft,
   ChevronRight,
-  Clock,
   ExternalLink,
   Images,
   Sparkles,
@@ -170,7 +169,7 @@ export const BlogSection: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => openPost(post)}
-                  className="relative aspect-[16/10] w-full overflow-hidden dark:bg-[#0c0c0c] bg-neutral-100 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-gold/60"
+                  className="relative aspect-[5/4] w-full overflow-hidden dark:bg-[#0c0c0c] bg-neutral-100 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-gold/60"
                   aria-label={`Open full post: ${post.title}`}
                 >
                   <img
@@ -178,7 +177,7 @@ export const BlogSection: React.FC = () => {
                     alt={cover.alt}
                     loading="lazy"
                     decoding="async"
-                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    className="h-full w-full object-cover object-[center_18%] transition-transform duration-500 group-hover:scale-105"
                   />
                   <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-transparent" />
 
@@ -202,9 +201,9 @@ export const BlogSection: React.FC = () => {
                 </button>
 
                 {/* Card Body */}
-                <div className="flex flex-1 flex-col p-5 sm:p-6">
+                <div className="flex flex-1 flex-col p-4 sm:p-5">
                   {/* Meta Row */}
-                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 font-mono text-[11px] dark:text-cream/55 text-neutral-500 mb-3">
+                  <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 font-mono text-[10px] dark:text-cream/55 text-neutral-500 mb-2">
                     <span className="inline-flex items-center gap-1.5 text-[#0a66c2] dark:text-[#38bdf8] font-medium">
                       <LinkedinIcon className="h-3 w-3" />
                       <span>{post.postType}</span>
@@ -214,33 +213,22 @@ export const BlogSection: React.FC = () => {
                       <Calendar className="h-3 w-3" />
                       <span>{post.date}</span>
                     </span>
-                    <span className="dark:text-white/20 text-black/20">•</span>
-                    <span className="inline-flex items-center gap-1">
-                      <Clock className="h-3 w-3" />
-                      <span>{post.readTime}</span>
-                    </span>
                   </div>
 
-                  <h3 className="font-forum text-xl dark:text-white text-neutral-900 leading-snug group-hover:text-gold transition-colors">
+                  <h3 className="font-forum text-lg dark:text-white text-neutral-900 leading-snug line-clamp-2 group-hover:text-gold transition-colors">
                     {post.title}
                   </h3>
 
-                  {post.authorNote && (
-                    <p className="mt-1.5 font-mono text-[11px] dark:text-cream/50 text-neutral-500">
-                      {post.authorNote}
-                    </p>
-                  )}
-
-                  <p className="mt-3 font-sans text-sm leading-relaxed dark:text-cream/75 text-neutral-600 font-light line-clamp-3">
+                  <p className="mt-2 font-sans text-xs leading-relaxed dark:text-cream/70 text-neutral-600 font-light line-clamp-2">
                     {post.excerpt}
                   </p>
 
                   {/* Tags */}
-                  <div className="mt-5 mb-6 flex flex-wrap gap-1.5">
-                    {post.tags.slice(0, 4).map((tag) => (
+                  <div className="mt-3 mb-4 flex flex-wrap gap-1.5">
+                    {post.tags.slice(0, 3).map((tag) => (
                       <span
                         key={tag}
-                        className="rounded-lg border dark:border-white/10 border-black/10 dark:bg-white/[0.03] bg-neutral-50 px-2.5 py-1 font-mono text-[10px] dark:text-cream/75 text-neutral-700"
+                        className="rounded-lg border dark:border-white/10 border-black/10 dark:bg-white/[0.03] bg-neutral-50 px-2 py-0.5 font-mono text-[10px] dark:text-cream/75 text-neutral-700"
                       >
                         #{tag}
                       </span>
@@ -248,7 +236,7 @@ export const BlogSection: React.FC = () => {
                   </div>
 
                   {/* Card Actions */}
-                  <div className="mt-auto pt-5 flex items-center justify-between gap-3 border-t dark:border-white/10 border-black/10">
+                  <div className="mt-auto pt-3.5 flex items-center justify-between gap-3 border-t dark:border-white/10 border-black/10">
                     <button
                       type="button"
                       onClick={() => openPost(post)}
