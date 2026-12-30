@@ -32,6 +32,64 @@ export const BLOG_CATEGORIES = [
 
 export const BLOG_POSTS: BlogPostItem[] = [
   {
+    id: 'aethermind-2026-phase-1-chops',
+    title: 'Team Alpha Nexus — Phase 1 Completed at AETHERMIND 2026 (Chops)',
+    subtitle: 'Building Chops — a Bangla-first AI farming companion for the National Innovation Challenge',
+    category: 'Milestones',
+    date: '30 December 2026',
+    readTime: '2 min read',
+    postType: 'Co-Authored Post',
+    authorNote: 'Team Alpha Nexus · Team Leader / Developer / Researcher (with Mohammad Saad Abrar & Fahim Shariar)',
+    excerpt:
+      'Team Alpha Nexus officially completed Phase 1 of Aethermind 2026 representing DIU — building Chops, a Bangla-first AI farming companion with photo-based crop disease and soil screening, hyper-local weather alerts, and voice-assisted guidance.',
+    caption: `Proud to share that our team, Team Alpha Nexus, has officially completed Phase 1 of Aethermind 2026! 🚀
+
+Representing Daffodil International University in this journey has been an energizing and rewarding experience. From shaping our initial concept and tackling tough technical challenges to refining our submission under tight deadlines, every step pushed us to think bigger and sharper.
+
+More than the official certification, this milestone belongs to the teamwork behind the scenes. The brainstorming sessions, late-night iteration sprints, constructive debates, and constant support made the entire process worth it. Grateful to be building alongside an incredible crew:
+
+Team Alpha Nexus:
+Saharia Hassan Safin – Team Leader / Developer / Researcher
+Mohammad Saad Abrar – Developer / Researcher
+Fahim Shariar (me) – Communicator
+
+For Phase 1, we built Chops, focused on For Phase 1, we built Chops, a Bangla-first AI farming companion that empowers farmers with photo-based crop disease and soil screening, hyper-local weather alerts, voice-assisted guidance aligned with official agricultural guidelines, and direct access to local agriculture officers..
+
+Huge thanks to the Aethermind 2026 organizers, mentors, and everyone supporting student builders to learn, collaborate, and innovate.
+
+Walking away inspired, grateful, and more motivated than ever to keep building. On to the next milestone! 💡`,
+    linkedinUrl: 'https://www.linkedin.com/feed/update/urn:li:activity:7543973167468494848/',
+    featured: true,
+    images: [
+      {
+        src: '/assets/blog/aethermind-phase1-1.jpg',
+        alt: 'Three Team Alpha Nexus members together after completing Aethermind 2026 Phase 1',
+        caption: 'Team Alpha Nexus (Saharia Hassan Safin, Mohammad Saad Abrar & Fahim Shariar) representing DIU.',
+      },
+      {
+        src: '/assets/blog/aethermind-phase1-2.jpg',
+        alt: 'Aethermind 2026 portal displaying downloadable Phase 1 certificate cards for Team Alpha Nexus',
+        caption: 'Aethermind 2026 official portal showing Phase 1 certificates ready to download and share.',
+      },
+      {
+        src: '/assets/blog/aethermind-phase1-3.jpg',
+        alt: 'AETHERMIND 2026 Certificate of Participation presented to Saharia Hassan Safin',
+        caption: 'BRACU BUCC AETHERMIND 2026 Certificate of Participation — Saharia Hassan Safin.',
+      },
+      {
+        src: '/assets/blog/aethermind-phase1-4.jpg',
+        alt: 'AETHERMIND 2026 Certificate of Participation presented to Fahim Shariar',
+        caption: 'BRACU BUCC AETHERMIND 2026 Certificate of Participation — Fahim Shariar.',
+      },
+      {
+        src: '/assets/blog/aethermind-phase1-5.jpg',
+        alt: 'AETHERMIND 2026 Certificate of Participation presented to Mohammad Saad Abrar',
+        caption: 'BRACU BUCC AETHERMIND 2026 Certificate of Participation — Mohammad Saad Abrar.',
+      },
+    ],
+    tags: ['Aethermind2026', 'TeamAlphaNexus', 'Chops AI', 'AgriTech', 'DIU', 'MilestoneUnlocked'],
+  },
+  {
     id: 'ai-builders-congress-finalist-transify-2',
     title: 'Team Alpha Nexus — Finalist at International AI Builders Congress 2026',
     subtitle: 'Showcasing Transify 2.0: AI-Powered Sign Language, Braille & Clinical Triage',

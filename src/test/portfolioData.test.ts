@@ -71,7 +71,7 @@ describe('Portfolio Core Data Integrity', () => {
   });
 
   it('validates all BLOG_POSTS entries have unique IDs, LinkedIn URLs, and existing local images', () => {
-    expect(BLOG_POSTS.length).toBe(4);
+    expect(BLOG_POSTS.length).toBe(5);
     const ids = new Set<string>();
 
     for (const post of BLOG_POSTS) {
