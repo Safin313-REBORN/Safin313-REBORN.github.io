@@ -1,6 +1,9 @@
 import { describe, it, expect } from 'vitest';
-import { CANDIDATE_INFO } from '../data/portfolioData';
+import fs from 'node:fs';
+import path from 'node:path';
+import { CANDIDATE_INFO, CERTIFICATES } from '../data/portfolioData';
 import { CARD_DETAILS } from '../data/cardDetails';
+import { CERTIFICATE_WHEEL_ITEMS } from '../data/certificateWheelData';
 
 describe('Portfolio Core Data Integrity', () => {
   it('validates WhatsApp Click-to-Chat API format uses numerical international format', () => {
@@ -34,6 +37,35 @@ describe('Portfolio Core Data Integrity', () => {
       expect(Array.isArray(card.tags)).toBe(true);
       expect(Array.isArray(card.metrics)).toBe(true);
       expect(Array.isArray(card.highlights)).toBe(true);
+    }
+  });
+
+  it('validates all CERTIFICATE_WHEEL_ITEMS have unique IDs, existing assets, and valid detailIds', () => {
+    const ids = new Set<string>();
+
+    for (const item of CERTIFICATE_WHEEL_ITEMS) {
+      expect(ids.has(item.id)).toBe(false);
+      ids.add(item.id);
+      expect(item.title).toBeTruthy();
+      expect(item.issuer).toBeTruthy();
+      expect(item.src).toBeTruthy();
+
+      const assetPath = path.resolve(process.cwd(), 'public', item.src.replace(/^\//, ''));
+      expect(fs.existsSync(assetPath), `Missing certificate asset: ${assetPath}`).toBe(true);
+
+      if (item.detailId) {
+        expect(CARD_DETAILS[item.detailId], `Missing CARD_DETAILS entry: ${item.detailId}`).toBeDefined();
+      }
+    }
+  });
+
+  it('validates all CERTIFICATES entries have unique IDs and valid detailIds', () => {
+    const ids = new Set<string>();
+
+    for (const cert of CERTIFICATES) {
+      expect(ids.has(cert.id)).toBe(false);
+      ids.add(cert.id);
+      expect(CARD_DETAILS[cert.detailId], `Missing CARD_DETAILS entry: ${cert.detailId}`).toBeDefined();
     }
   });
 });

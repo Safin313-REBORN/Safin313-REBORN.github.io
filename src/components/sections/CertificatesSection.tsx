@@ -52,12 +52,9 @@ export const CertificatesSection: React.FC<CertificatesSectionProps> = ({ onSele
 
   // Paginated visible cards for the fanned deck
   const visibleCertificates = useMemo(() => {
-    if (selectedCategory === 'All') {
-      const start = currentPage * PAGE_SIZE;
-      return filteredCertificates.slice(start, start + PAGE_SIZE);
-    }
-    return filteredCertificates;
-  }, [selectedCategory, currentPage, filteredCertificates]);
+    const start = currentPage * PAGE_SIZE;
+    return filteredCertificates.slice(start, start + PAGE_SIZE);
+  }, [currentPage, filteredCertificates]);
 
   // Calculate fan rotation angle for each card based on its position in the hand
   const getCardAngle = (index: number, total: number) => {
@@ -272,7 +269,7 @@ export const CertificatesSection: React.FC<CertificatesSectionProps> = ({ onSele
             <div
               className="button-box"
               role="region"
-              aria-label="Certificate Deck 1-4 Controller"
+              aria-label={`Certificate Deck 1-${totalPages} Controller`}
             >
               {/* Sibling 1: Left Touch Zone (Previous Deck) */}
               <button

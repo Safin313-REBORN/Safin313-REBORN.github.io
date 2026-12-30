@@ -925,6 +925,236 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     tags: ['Youth Solutions Lab', 'DIU HRDI', 'SkillUp Club', 'Leadership', 'Social Innovation', 'Youth Empowerment']
   },
 
+  'cert-stem2connect-ai-hackathon-2026': {
+    id: 'cert-stem2connect-ai-hackathon-2026',
+    title: 'STEM2Connect AI Hackathon 2026 — Project THAMUN',
+    category: 'AI Hackathon Credential',
+    badge: 'AI Hackathon',
+    subtitle: 'STEM2Connect · Project THAMUN Submission',
+    dateOrRank: '23 December 2026',
+    description: 'Certificate presented to Saharia Hassan Safin for submitting the project THAMUN to the STEM2Connect AI Hackathon 2026 on December 23, 2026. Signed by Executive Directors Anna Cao and Andrea Lo of STEM2Connect, with certificate verification available via stem2connect@gmail.com.',
+    highlights: [
+      'Successfully submitted the project THAMUN to the STEM2Connect AI Hackathon 2026.',
+      'Demonstrated applied AI solution design and rapid hackathon prototype delivery.',
+      'Endorsed by STEM2Connect Executive Directors Anna Cao and Andrea Lo.',
+      'Verifiable directly via STEM2Connect official contact (stem2connect@gmail.com).'
+    ],
+    metrics: [
+      { label: 'Event', value: 'AI Hackathon 2026', helper: 'STEM2Connect' },
+      { label: 'Project', value: 'THAMUN', helper: 'Submitted hackathon project' },
+      { label: 'Date', value: '23 Dec 2026', helper: 'Official certificate date' },
+      { label: 'Verification', value: 'Email Verified', helper: 'stem2connect@gmail.com' }
+    ],
+    tags: ['STEM2Connect', 'AI Hackathon', 'THAMUN', 'Applied AI', 'Prototype Submission']
+  },
+
+  'cert-bracu-aethermind-2026': {
+    id: 'cert-bracu-aethermind-2026',
+    title: 'AETHERMIND 2026 — The National Innovation Challenge',
+    category: 'National Innovation Credential',
+    badge: 'National Challenge',
+    subtitle: 'BRAC University Computer Club (BUCC) · Preliminary Round',
+    dateOrRank: '2026',
+    description: 'Certificate of Participation presented to Saharia Hassan Safin in recognition of successfully participating in the Preliminary round of AETHERMIND 2026, The National Innovation Challenge, organized by BRAC University Computer Club (BUCC). Signed by Md. Tawhid Anwar (Advisor), Arif Shakil (Co-Advisor), and Jauad Ahmed Sadik (President).',
+    highlights: [
+      'Competed in the Preliminary round of AETHERMIND 2026, The National Innovation Challenge.',
+      'Organized by BRAC University Computer Club (BUCC) under BRAC University.',
+      'Focused on national-level problem solving, ideation, and innovation presentation.',
+      'Signed by BUCC Advisor Md. Tawhid Anwar, Co-Advisor Arif Shakil, and President Jauad Ahmed Sadik.'
+    ],
+    metrics: [
+      { label: 'Event', value: 'AETHERMIND 2026', helper: 'National Innovation Challenge' },
+      { label: 'Round', value: 'Preliminary', helper: 'Official participation round' },
+      { label: 'Organizer', value: 'BRACU BUCC', helper: 'BRAC University Computer Club' },
+      { label: 'Year', value: '2026', helper: 'Competition year' }
+    ],
+    tags: ['AETHERMIND 2026', 'BRAC University', 'BUCC', 'National Innovation Challenge', 'Competition']
+  },
+
+  'cert-devengers-ai-quizoff-2026': {
+    id: 'cert-devengers-ai-quizoff-2026',
+    title: 'ChatGPT AI QuizOff 2026 — Certificate of Participation',
+    category: 'AI Competition Credential',
+    badge: 'AI Quiz Off 2026',
+    subtitle: 'Devengers (via Unstop) · Daffodil International University',
+    dateOrRank: '2026',
+    description: 'Certificate of Participation certifying that Saharia Hassan Safin from Daffodil International University, Bangladesh (as Team Saharia Hassan Safin) participated in ChatGPT AI QuizOff organized by the Devengers via Unstop, featuring partners including MLH, Lovable, GitHub, .xyz, and Web Hurry.',
+    highlights: [
+      'Participated as Team Saharia Hassan Safin representing Daffodil International University, Bangladesh.',
+      'Competed in the ChatGPT AI QuizOff challenge organized by the Devengers.',
+      'Hosted on Unstop alongside ecosystem partners including MLH, Lovable, GitHub, .xyz, and Web Hurry.',
+      'Includes QR verification on the official certificate issued in 2026.'
+    ],
+    metrics: [
+      { label: 'Event', value: 'AI Quiz Off 2026', helper: 'ChatGPT AI QuizOff' },
+      { label: 'Organizer', value: 'Devengers', helper: 'Hosted via Unstop' },
+      { label: 'Institution', value: 'DIU, Bangladesh', helper: 'Team Saharia Hassan Safin' },
+      { label: 'Year', value: '2026', helper: 'Competition year' }
+    ],
+    tags: ['ChatGPT AI QuizOff', 'Devengers', 'Unstop', 'AI Quiz', 'DIU', 'MLH']
+  },
+
+  'cert-devengers-quiz-excellence-2026': {
+    id: 'cert-devengers-quiz-excellence-2026',
+    title: 'Devengers Technical Quiz — Certificate of Excellence',
+    category: 'Competition Excellence Credential',
+    badge: 'Excellence Award',
+    subtitle: 'Devengers (via Unstop) · Daffodil International University',
+    dateOrRank: '2026',
+    description: 'Certificate of Excellence certifying that Saharia Hassan Safin from Daffodil International University, Bangladesh (as Team Saharia Hassan Safin) participated in the Quiz organized by the Devengers via Unstop, with event partners including MLH, Lovable, GitHub, .xyz, and Web Hurry.',
+    highlights: [
+      'Awarded Certificate of Excellence in the Devengers technical quiz event.',
+      'Competed as Team Saharia Hassan Safin representing Daffodil International University, Bangladesh.',
+      'Hosted on Unstop with partner support from MLH, Lovable, GitHub, .xyz, and Web Hurry.',
+      'Includes QR code verification on the official certificate.'
+    ],
+    metrics: [
+      { label: 'Award', value: 'Excellence', helper: 'Certificate of Excellence' },
+      { label: 'Organizer', value: 'Devengers', helper: 'Hosted via Unstop' },
+      { label: 'Institution', value: 'DIU, Bangladesh', helper: 'Team Saharia Hassan Safin' },
+      { label: 'Year', value: '2026', helper: 'Competition year' }
+    ],
+    tags: ['Certificate of Excellence', 'Devengers', 'Unstop', 'Technical Quiz', 'DIU']
+  },
+
+  'cert-ai-builders-idea-to-unicorn-2026': {
+    id: 'cert-ai-builders-idea-to-unicorn-2026',
+    title: 'International AI Builders Congress 2026 — Idea to Unicorn',
+    category: 'AI Product Competition Credential',
+    badge: 'AI Builders Congress',
+    subtitle: 'CloudCamp Bangladesh × Daffodil International University',
+    dateOrRank: '26 December 2026',
+    description: 'Certificate of Participation proudly presented to Saharia Hassan Safin for actively participating in Idea to Unicorn, the team-based competition at The International AI Builders Congress 2026, organized by CloudCamp Bangladesh and co-organized by Daffodil International University on 26 December 2026. Recognized for turning an idea into a functional AI product that addresses a real-world problem. Signed by Mohammad Mahdee-uz Zaman (Founder and Chairman, CloudCamp Bangladesh) and Professor Dr. Md. Fokhray Hossain (Dean, Faculty of Science and Information Technology & Convener, DIU).',
+    highlights: [
+      'Competed in Idea to Unicorn, the team-based AI product competition at the International AI Builders Congress 2026.',
+      'Focused on transforming an innovative concept into a functional AI product solving a real-world problem.',
+      'Organized by CloudCamp Bangladesh and co-organized by Daffodil International University on 26 December 2026.',
+      'Signed by Mohammad Mahdee-uz Zaman (CloudCamp Bangladesh) and Professor Dr. Md. Fokhray Hossain (Dean, FSIT, DIU).'
+    ],
+    metrics: [
+      { label: 'Track', value: 'Idea to Unicorn', helper: 'Team-based AI competition' },
+      { label: 'Organizer', value: 'CloudCamp BD × DIU', helper: 'International AI Builders Congress' },
+      { label: 'Date', value: '26 Dec 2026', helper: 'Official event date' },
+      { label: 'Focus', value: 'AI Product Build', helper: 'Real-world problem solving' }
+    ],
+    tags: ['AI Builders Congress', 'Idea to Unicorn', 'CloudCamp Bangladesh', 'DIU', 'AI Product', 'Team Competition']
+  },
+
+  'cert-msa-ai-study-group-2026': {
+    id: 'cert-msa-ai-study-group-2026',
+    title: 'Microsoft Student Ambassadors — AI & Microsoft Certification Study Group',
+    category: 'Technical Study Group Credential',
+    badge: 'Microsoft Campus Club',
+    subtitle: 'Microsoft Student Ambassadors Campus Club',
+    dateOrRank: '6 December 2026',
+    description: 'Certificate presented to Saharia Hassan Safin in recognition of active participation in and successful completion of the Microsoft Student Ambassadors-led AI & Microsoft Certification Study Group Session on 6 December 2026. Presented by Md Alamin Ali (Campus Club).',
+    highlights: [
+      'Completed the Microsoft Student Ambassadors-led AI & Microsoft Certification Study Group Session.',
+      'Recognized for active participation in guided AI and Microsoft certification preparation.',
+      'Issued on 6 December 2026 under the Microsoft Student Ambassadors Campus Club initiative.',
+      'Presented and endorsed by Md Alamin Ali (Campus Club).'
+    ],
+    metrics: [
+      { label: 'Program', value: 'AI Study Group', helper: 'Microsoft Certification prep' },
+      { label: 'Organizer', value: 'MSA Campus Club', helper: 'Microsoft Student Ambassadors' },
+      { label: 'Date', value: '6 Dec 2026', helper: 'Official session date' },
+      { label: 'Presenter', value: 'Md Alamin Ali', helper: 'Campus Club' }
+    ],
+    tags: ['Microsoft Student Ambassadors', 'AI Study Group', 'Microsoft Certification', 'Campus Club']
+  },
+
+  'cert-decodep-gemini-quiz-war-2026': {
+    id: 'cert-decodep-gemini-quiz-war-2026',
+    title: 'Gemini Quiz War — Certificate of Participation',
+    category: 'AI Competition Credential',
+    badge: 'Gemini Quiz War',
+    subtitle: 'DECODEP (via Unstop) · Generative AI Assessment',
+    dateOrRank: '2026',
+    description: 'Certificate of Participation certifying that Saharia Hassan Safin successfully participated in the Gemini Quiz War organized by DECODEP (Decode · Develop · Dominate) via Unstop. Signed by Jaichandran V (Founder – DECODEP) and Jerin J (Co-Founder), with QR verification.',
+    highlights: [
+      'Successfully participated in the Gemini Quiz War organized by DECODEP via Unstop.',
+      'Evaluated knowledge and speed in generative AI and Gemini-focused technical challenges.',
+      'Signed by Jaichandran V (Founder – DECODEP) and Jerin J (Co-Founder).',
+      'Includes QR verification code on the official DECODEP certificate.'
+    ],
+    metrics: [
+      { label: 'Event', value: 'Gemini Quiz War', helper: 'Generative AI quiz challenge' },
+      { label: 'Organizer', value: 'DECODEP', helper: 'Hosted via Unstop' },
+      { label: 'Signatories', value: 'Founder & Co-Founder', helper: 'Jaichandran V & Jerin J' },
+      { label: 'Year', value: '2026', helper: 'Issued credential year' }
+    ],
+    tags: ['Gemini Quiz War', 'DECODEP', 'Unstop', 'Generative AI', 'Quiz Competition']
+  },
+
+  'cert-diu-sqat-summit-2026-project': {
+    id: 'cert-diu-sqat-summit-2026-project',
+    title: 'SQAT Summit 2026 — Project Showcasing Certificate',
+    category: 'Academic & Software Engineering Credential',
+    badge: 'SQAT Summit 2026',
+    subtitle: 'SQAT Club · Dept. of Software Engineering, Daffodil International University',
+    dateOrRank: '18 November 2026',
+    description: 'Certificate presented to Saharia Hassan Safin for successfully participating in Project Showcasing, organized as part of SQAT Summit 2026 by the Software Quality Assurance and Testing (SQAT) Club, Department of Software Engineering, Daffodil International University, held on November 18, 2026. Signed by Dr. Imran Mahmud (Professor and Head, Dept. of SWE, DIU) and Md. Shohag Ali (Convener, SQAT Club & Senior Lecturer, Dept. of SWE, DIU).',
+    highlights: [
+      'Successfully participated in Project Showcasing during SQAT Summit 2026 at Daffodil International University.',
+      'Recognized for enthusiasm, active engagement, and dedication throughout the software engineering summit.',
+      'Organized by the Software Quality Assurance and Testing (SQAT) Club, Dept. of Software Engineering, DIU.',
+      'Signed by Dr. Imran Mahmud (Professor & Head, SWE) and Md. Shohag Ali (Convener, SQAT Club).'
+    ],
+    metrics: [
+      { label: 'Event', value: 'SQAT Summit 2026', helper: 'Project Showcasing track' },
+      { label: 'Organizer', value: 'DIU SQAT Club', helper: 'Dept. of Software Engineering' },
+      { label: 'Date', value: '18 Nov 2026', helper: 'Official event date' },
+      { label: 'Verification', value: 'QR Verified', helper: 'Signed by Head & Convener' }
+    ],
+    tags: ['SQAT Summit 2026', 'Project Showcasing', 'Software Engineering', 'DIU', 'SQAT Club', 'QA & Testing']
+  },
+
+  'cert-skillinf-portfolio-hackathon-2026': {
+    id: 'cert-skillinf-portfolio-hackathon-2026',
+    title: 'Portfolio Design Hackathon 2026 — Build, Deploy & Showcase',
+    category: 'Web Design Hackathon Credential',
+    badge: 'Design Hackathon',
+    subtitle: 'Skillinf (via Unstop) · Daffodil International University',
+    dateOrRank: '2026',
+    description: 'Certificate of Participation certifying that Saharia Hassan Safin from Daffodil International University, Bangladesh participated in Portfolio Design Hackathon 2026 – Build, Deploy & Showcase Your Creative, organized by Skillinf via Unstop, featuring QR verification.',
+    highlights: [
+      'Participated in Portfolio Design Hackathon 2026 – Build, Deploy & Showcase Your Creative.',
+      'Represented Daffodil International University, Bangladesh in the Skillinf competition on Unstop.',
+      'Highlighted end-to-end portfolio UI design, frontend engineering, and live web deployment.',
+      'Includes QR verification on the official Unstop-issued certificate.'
+    ],
+    metrics: [
+      { label: 'Event', value: 'Design Hackathon', helper: 'Portfolio Design Hackathon 2026' },
+      { label: 'Organizer', value: 'Skillinf', helper: 'Hosted via Unstop' },
+      { label: 'Institution', value: 'DIU, Bangladesh', helper: 'Official affiliation' },
+      { label: 'Year', value: '2026', helper: 'Competition year' }
+    ],
+    tags: ['Portfolio Design Hackathon', 'Skillinf', 'Unstop', 'UI/UX', 'Web Deployment', 'Frontend']
+  },
+
+  'cert-ai-builders-zero-to-launch-2026': {
+    id: 'cert-ai-builders-zero-to-launch-2026',
+    title: 'International AI Builders Congress 2026 — Zero to Launch',
+    category: 'AI Builder Challenge Credential',
+    badge: 'Single-Prompt Challenge',
+    subtitle: 'CloudCamp Bangladesh × Daffodil International University',
+    dateOrRank: '26 December 2026',
+    description: 'Certificate of Participation proudly presented to Saharia Hassan Safin for actively participating in Zero to Launch, the single-prompt challenge at the International AI Builders Congress 2026, organized by CloudCamp Bangladesh and co-organized by Daffodil International University on 26 December 2026. Recognized for curiosity, creativity, focus, and building an AI product from a single prompt. Signed by Mohammad Mahdee-uz Zaman (Founder and Chairman, CloudCamp Bangladesh) and Professor Dr. Md. Fokhray Hossain (Dean, Faculty of Science and Information Technology & Convener, DIU).',
+    highlights: [
+      'Competed in Zero to Launch, the single-prompt challenge at the International AI Builders Congress 2026.',
+      'Demonstrated rapid prompt-to-product execution by building an AI product from a single prompt.',
+      'Organized by CloudCamp Bangladesh and co-organized by Daffodil International University on 26 December 2026.',
+      'Signed by Mohammad Mahdee-uz Zaman (CloudCamp Bangladesh) and Professor Dr. Md. Fokhray Hossain (Dean, FSIT, DIU).'
+    ],
+    metrics: [
+      { label: 'Track', value: 'Zero to Launch', helper: 'Single-prompt challenge' },
+      { label: 'Organizer', value: 'CloudCamp BD × DIU', helper: 'International AI Builders Congress' },
+      { label: 'Date', value: '26 Dec 2026', helper: 'Official event date' },
+      { label: 'Format', value: 'Single-Prompt AI', helper: 'Rapid AI product build' }
+    ],
+    tags: ['AI Builders Congress', 'Zero to Launch', 'CloudCamp Bangladesh', 'DIU', 'Prompt Engineering', 'AI Product']
+  },
+
   // ----------------------------------------------------
   // SECTION 08: LEADERSHIP, CLUBS & EXPERIENCE
   // ----------------------------------------------------
